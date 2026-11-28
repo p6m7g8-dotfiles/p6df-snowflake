@@ -41,11 +41,8 @@ p6df::modules::snowflake::external::brews() {
 p6df::modules::snowflake::langs() {
 
   # Python
-  uv add snowflake-connector-python
-  uv add snowflake-sqlalchemy
-  uv add snowflake-pandas
-  uv add pyarrow
-  uv add snowflake-cli
+  uv pip install snowflake-connector-python snowflake-sqlalchemy snowflake-pandas pyarrow
+  uv tool install snowflake-cli
 
   # Node.js
   p6_js_npm_global_install snowflake-sdk
